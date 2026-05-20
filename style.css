@@ -1,0 +1,58 @@
+body {
+
+    background-color: #dbeafe;
+
+    font-family: Arial;
+
+    text-align: center;
+
+}
+
+h1 {
+
+    color: darkblue;
+
+    font-size: 50px;
+
+    margin-top: 50px;
+
+}
+
+p {
+
+    font-size: 25px;
+
+    color: black;
+
+}
+
+button {
+
+    background-color: darkblue;
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    font-size: 18px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background-color: black;
+
+}
+ul {
+
+    list-style-position: inside;
+
+    font-size: 22px;
+
+}
